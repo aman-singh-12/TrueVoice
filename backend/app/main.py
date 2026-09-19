@@ -28,6 +28,8 @@ from app.db.session import async_engine
 from app.detectors.registry import DetectorRegistry
 from app.api import api_router, websocket_router
 
+import utils.transport
+import utils.session
 logger = logging.getLogger("truevoice")
 
 
